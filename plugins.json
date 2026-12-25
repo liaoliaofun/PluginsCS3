@@ -1,19 +1,19 @@
 [
     {
         "iconUrl": "https://phe69.shop/favicon.ico",
-        "fileHash": "sha256-d0291c92bbfa966aac781c67f7db96ea89c63ce0e61733d9ef06a6858283677c",
+        "fileHash": "sha256-d29ddd62a21af4324c9a05eef50a786c995136cc4f2b14988cda6c4292d23c1d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 22229,
+        "fileSize": 23796,
         "status": 1,
         "language": "vi",
         "authors": [
-            "NguyenThanhBinh"
+            "Phe69"
         ],
         "tvTypes": [
             "NSFW"
         ],
-        "version": 7,
+        "version": 9,
         "internalName": "Phe69Provider",
         "description": "Phe69 Catalog + HLS provider (ported from Termux JS addon)",
         "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/Phe69Provider.cs3",
