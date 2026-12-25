@@ -1,9 +1,9 @@
 [
     {
-        "fileHash": "sha256-9e0ffa31cecd533dacf72b958fc7ca0e67cccf07b8938d1ffa367fa259619e27",
+        "fileHash": "sha256-f5fc5378ba40cdb0de2a354488cad226cc4a9107fc7cae3e4d039dd061cd9cfa",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 16094,
+        "fileSize": 16404,
         "status": 1,
         "authors": [
             "Custom"
