@@ -1,20 +1,25 @@
 [
     {
-        "fileHash": "sha256-f020589df6add96bf8f6cfdc1de466407f0083cd893b5039d114b66ebcc3f4c4",
+        "iconUrl": "https://motphimi.com/favicon.ico",
+        "fileHash": "sha256-739d596538b011c2d27d7309f2b37cd5fddc06db6ead21a67869bafa72cb62aa",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 16944,
-        "status": 1,
+        "fileSize": 20032,
+        "status": 3,
+        "language": "vi",
         "authors": [
-            "Custom"
+            "OpenAI"
         ],
         "tvTypes": [
-            "NSFW"
+            "Movie",
+            "TvSeries",
+            "Cartoon",
+            "Anime"
         ],
-        "version": 2,
-        "internalName": "EpornerLtx",
-        "description": "Inkwonk LTX playlist parser for Eporner",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/EpornerLtx.cs3",
-        "name": "EpornerLtx"
+        "version": 1,
+        "internalName": "MotPhim",
+        "description": "MotPhim Vietnamese movie and TV provider",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/MotPhim.cs3",
+        "name": "MotPhim"
     }
 ]
