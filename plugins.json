@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://motphimi.com/favicon.ico",
-        "fileHash": "sha256-739d596538b011c2d27d7309f2b37cd5fddc06db6ead21a67869bafa72cb62aa",
+        "fileHash": "sha256-d2b23b65b45949c08266d5803106f28704591b8543a7caca11010dba1587f345",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 20032,
+        "fileSize": 22014,
         "status": 3,
         "language": "vi",
         "authors": [
