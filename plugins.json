@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://vieflix.life/favicon.ico",
-        "fileHash": "sha256-11e885c1e0bd082a1d28b43f2e1d74b294a28b3af5fdf863d9ef6ba1bc757d83",
+        "fileHash": "sha256-8fe05a30cff9714d4b17207ccdcc65d07b791b915832fbc30ee29038396c22bb",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 31523,
+        "fileSize": 33898,
         "status": 1,
         "language": "vi",
         "authors": [
