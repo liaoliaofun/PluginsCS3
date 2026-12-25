@@ -1,22 +1,23 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=viet69.be&sz=%size%",
-        "fileHash": "sha256-427a0e0f2ef2fe83a7dc2f01eef61be3acb18bf7f667fdb77e6638023be444b2",
+        "iconUrl": "https://phe69.shop/favicon.ico",
+        "fileHash": "sha256-f0d09d4df478647bb7a4fe27f0b344d5d2656a7585dc82710ccb2bd03f46497a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 36591,
+        "fileSize": 19299,
         "status": 1,
         "language": "vi",
         "authors": [
-            "Viet69"
+            "NguyenThanhBinh"
         ],
         "tvTypes": [
-            "NSFW"
+            "NSFW",
+            "Movie"
         ],
         "version": 1,
-        "internalName": "Viet69Provider",
-        "description": "Viet69 catalog, search & HLS resolver plugin",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/Viet69Provider.cs3",
-        "name": "Viet69Provider"
+        "internalName": "Phe69Provider",
+        "description": "Phe69 Catalog + HLS provider (ported from Termux JS addon)",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/Phe69Provider.cs3",
+        "name": "Phe69Provider"
     }
 ]
