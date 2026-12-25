@@ -1,14 +1,14 @@
 [
     {
         "iconUrl": "https://motphimi.com/favicon.ico",
-        "fileHash": "sha256-799f1a52b26159933a4803e22e1174a0378d27afaf9b80c80b207c06fa8360a1",
+        "fileHash": "sha256-1a6a5ada905b29735371c04373f59f7d7aaf8f8f4cd68e7e3c11debb678def5c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 22641,
-        "status": 3,
+        "fileSize": 23727,
+        "status": 1,
         "language": "vi",
         "authors": [
-            "OpenAI"
+            "motphim"
         ],
         "tvTypes": [
             "Movie",
@@ -16,7 +16,7 @@
             "Cartoon",
             "Anime"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "MotPhim",
         "description": "MotPhim Vietnamese movie and TV provider",
         "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/MotPhim.cs3",
