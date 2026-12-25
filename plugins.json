@@ -1,0 +1,22 @@
+[
+    {
+        "iconUrl": "https://phe69.shop/favicon.ico",
+        "fileHash": "sha256-057b12f824c6c306afcacd94252677e71dd14fa98b7e740a3520900eaf7fa001",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
+        "fileSize": 22259,
+        "status": 1,
+        "language": "vi",
+        "authors": [
+            "Phe69"
+        ],
+        "tvTypes": [
+            "NSFW"
+        ],
+        "version": 6,
+        "internalName": "Phe69Provider",
+        "description": "Phe69 Catalog + HLS provider (ported from Termux JS addon)",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/Phe69Provider.cs3",
+        "name": "Phe69Provider"
+    }
+]
