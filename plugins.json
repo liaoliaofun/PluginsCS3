@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://phe69.shop/favicon.ico",
-        "fileHash": "sha256-45dfcb6eb1723f60864eb76743055d3153dbd849367a43ea1b8f56f1f7c8b5ff",
+        "fileHash": "sha256-46fa93a2218552318d9b4b0043ac0aea8b4675f786e3699d7db8ced1cca12a87",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 22428,
+        "fileSize": 22165,
         "status": 1,
         "language": "vi",
         "authors": [
@@ -14,7 +14,7 @@
             "NSFW",
             "Movie"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "Phe69Provider",
         "description": "Phe69 Catalog + HLS provider (ported from Termux JS addon)",
         "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/Phe69Provider.cs3",
