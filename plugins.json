@@ -1,25 +1,23 @@
 [
     {
-        "iconUrl": "https://motphimi.com/favicon.ico",
-        "fileHash": "sha256-e1222f6a19a9e13685998f47c5039ed37caf15d12ab5e8dd063dd59e179a7e03",
+        "iconUrl": "https://vieflix.life/favicon.ico",
+        "fileHash": "sha256-5be21b99843eeaa5c36e11858cefd9e441336ea0f78ada3dcba4ad54f460d2b1",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 26180,
+        "fileSize": 18171,
         "status": 1,
         "language": "vi",
         "authors": [
-            "motphim"
+            "VIEFLIX Provider"
         ],
         "tvTypes": [
             "Movie",
-            "TvSeries",
-            "Cartoon",
-            "Anime"
+            "TvSeries"
         ],
-        "version": 6,
-        "internalName": "MotPhim",
-        "description": "MotPhim Vietnamese movie and TV provider",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/MotPhim.cs3",
-        "name": "MotPhim"
+        "version": 1,
+        "internalName": "VIEFLIX",
+        "description": "VIEFLIX \u2013 phim Vietsub v\u00e0 thuy\u1ebft minh",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/VIEFLIX.cs3",
+        "name": "VIEFLIX"
     }
 ]
