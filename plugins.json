@@ -1,0 +1,22 @@
+[
+    {
+        "fileHash": "sha256-313d7e35ff95042a069df7e414c623920c1e63a5817197a2fca1aec3727189c2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
+        "fileSize": 17714,
+        "status": 0,
+        "language": "vi",
+        "authors": [
+            "Ngu\u1ed3n C"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": -1,
+        "internalName": "CloudstreamPlugins",
+        "description": "Ngu\u1ed3n C - StreamC direct resolver",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/CloudstreamPlugins.cs3",
+        "name": "CloudstreamPlugins"
+    }
+]
