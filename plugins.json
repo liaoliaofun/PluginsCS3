@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://vieflix.life/favicon.ico",
-        "fileHash": "sha256-cdd05ba854870a79956a892cf11fae32501db1cd6c3ba7a414f3d88c07381684",
+        "fileHash": "sha256-8d533da3f5ec17702360b037ed2bb59430fd3b083df0063fe0b9a989a3e908ef",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 46403,
+        "fileSize": 46767,
         "status": 1,
         "language": "vi",
         "authors": [
@@ -14,7 +14,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 18,
+        "version": 19,
         "internalName": "VIEFLIX",
         "description": "VIEFLIX \u2013 phim Vietsub v\u00e0 thuy\u1ebft minh",
         "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/VIEFLIX.cs3",
