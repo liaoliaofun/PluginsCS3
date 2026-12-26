@@ -1,10 +1,10 @@
 [
     {
-        "fileHash": "sha256-ab81e121d124875f03dfb0d4fff6109a2a3ae7f66aaff1681677776e0534ac71",
+        "fileHash": "sha256-ce65cc68b7b9596bf9e9fa7f478a7525661e875b43891ec14ccd2e1770ea3bca",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 17708,
-        "status": 0,
+        "fileSize": 17707,
+        "status": 1,
         "language": "vi",
         "authors": [
             "Ngu\u1ed3n C"
@@ -13,7 +13,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": -1,
+        "version": 1,
         "internalName": "NguonC",
         "description": "Ngu\u1ed3n C - StreamC direct resolver",
         "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/NguonC.cs3",
