@@ -1,23 +1,23 @@
 [
     {
-        "iconUrl": "https://phim.nguonc.com/public/images/Logo/tv.png",
-        "fileHash": "sha256-07deae23bdff0701e17a15f077ad074e1f80657432634ad13a90879a3f375f5d",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=motchillcy.im&sz=%size%",
+        "fileHash": "sha256-8a6bfb40ec9a57ee7d119abafc611f67500999098facbd5afc107b6021759084",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 31360,
+        "fileSize": 21463,
         "status": 1,
         "language": "vi",
         "authors": [
-            "Ngu\u1ed3n C"
+            "ChatGPT"
         ],
         "tvTypes": [
             "Movie",
             "TvSeries"
         ],
-        "version": 11,
-        "internalName": "NguonC",
-        "description": "Ngu\u1ed3n C - phim Vi\u1ec7t v\u00e0 StreamC direct resolver",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/NguonC.cs3",
-        "name": "NguonC"
+        "version": 1,
+        "internalName": "MotChillcyProvider",
+        "description": "MotChillcy movie and TV provider",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/MotChillcyProvider.cs3",
+        "name": "MotChillcyProvider"
     }
 ]
