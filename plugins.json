@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://phim.nguonc.com/public/images/Logo/tv.png",
-        "fileHash": "sha256-942a4e4de544873eeb311ea85c7ebcb11df3669008d8a5393054e88fe1cc0d2d",
+        "fileHash": "sha256-9523c45ba1589dd82983311693f2f05088b0efe8b615972fe85e7eff0bff9f9c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 29365,
+        "fileSize": 30307,
         "status": 1,
         "language": "vi",
         "authors": [
@@ -14,7 +14,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 3,
         "internalName": "NguonC",
         "description": "Ngu\u1ed3n C - phim Vi\u1ec7t v\u00e0 StreamC direct resolver",
         "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/NguonC.cs3",
