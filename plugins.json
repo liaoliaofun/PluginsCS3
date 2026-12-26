@@ -1,9 +1,9 @@
 [
     {
-        "fileHash": "sha256-313d7e35ff95042a069df7e414c623920c1e63a5817197a2fca1aec3727189c2",
+        "fileHash": "sha256-ab81e121d124875f03dfb0d4fff6109a2a3ae7f66aaff1681677776e0534ac71",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 17714,
+        "fileSize": 17708,
         "status": 0,
         "language": "vi",
         "authors": [
@@ -14,9 +14,9 @@
             "TvSeries"
         ],
         "version": -1,
-        "internalName": "CloudstreamPlugins",
+        "internalName": "NguonC",
         "description": "Ngu\u1ed3n C - StreamC direct resolver",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/CloudstreamPlugins.cs3",
-        "name": "CloudstreamPlugins"
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/NguonC.cs3",
+        "name": "NguonC"
     }
 ]
