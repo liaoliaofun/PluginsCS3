@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://phim.nguonc.com/public/images/Logo/tv.png",
-        "fileHash": "sha256-9bb857ffd3c9823b33b5b5754be6551f734e63d591d6084a207d4c2f4dad7d9f",
+        "fileHash": "sha256-1449dc917144006de851b4487bdf88104929f69393595192b9d00d96485f048d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 25233,
+        "fileSize": 25488,
         "status": 1,
         "language": "vi",
         "authors": [
