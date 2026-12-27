@@ -1,23 +1,24 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=motchillcy.im&sz=%size%",
-        "fileHash": "sha256-632672cd9c7355f9ea9be4804fd804aa6ce1e9b7469cb6f923ab10a7a9d12148",
+        "iconUrl": "https://vsmov.com/favicon.ico",
+        "fileHash": "sha256-7592f164eaa10df3d2efa61e40fb37519b43951d809d614b9133b21e3bf1ef18",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 44021,
+        "fileSize": 19171,
         "status": 1,
         "language": "vi",
         "authors": [
-            "ChatGPT"
+            "VSMOV Plugin"
         ],
         "tvTypes": [
             "Movie",
-            "TvSeries"
+            "TvSeries",
+            "AsianDrama"
         ],
         "version": 1,
-        "internalName": "MotChillcyProvider",
-        "description": "MotChillcy movie and TV provider",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/MotChillcyProvider.cs3",
-        "name": "MotChillcyProvider"
+        "internalName": "VsmovPlugin",
+        "description": "Plugin xem phim t\u1eeb VSMOV (vsmov.com)",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/VsmovPlugin.cs3",
+        "name": "VsmovPlugin"
     }
 ]
