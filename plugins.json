@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://vsmov.com/favicon.ico",
-        "fileHash": "sha256-18713f97063b8d092db808ca7de7cf0d05b409a6f76942f4ad2e0ae47c93523d",
+        "fileHash": "sha256-ceeb68d7e4dbdc26cd1eed19d50d97d328a8b5b91ceb64c4f93034e3a9418a38",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 34496,
+        "fileSize": 34603,
         "status": 1,
         "language": "vi",
         "authors": [
