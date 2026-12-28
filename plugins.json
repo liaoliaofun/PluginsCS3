@@ -1,24 +1,23 @@
 [
     {
-        "iconUrl": "https://vsmov.com/favicon.ico",
-        "fileHash": "sha256-d23026b7e39870f34ad39210f0235b142925e8baa942eb3f6c9b1afc221af9e4",
+        "fileHash": "sha256-3bebccc57449f23dcfa9f045385e2d77a357dc694483f44f682c1008273dab12",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 66325,
+        "fileSize": 33862,
         "status": 1,
-        "language": "vi",
         "authors": [
-            "VSMOV Plugin"
+            "Ngu\u1ed3n C"
         ],
         "tvTypes": [
             "Movie",
             "TvSeries",
-            "AsianDrama"
+            "Anime",
+            "Cartoon"
         ],
-        "version": 6,
-        "internalName": "VsmovPlugin",
-        "description": "Plugin xem phim t\u1eeb VSMOV (vsmov.com)",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/VsmovPlugin.cs3",
-        "name": "VsmovPlugin"
+        "version": 1,
+        "internalName": "NguonC",
+        "description": "Ngu\u1ed3n C \u2013 API JSON v\u00e0 StreamC HLS resolver",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/NguonC.cs3",
+        "name": "NguonC"
     }
 ]
