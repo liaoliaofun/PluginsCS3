@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://vsmov.com/favicon.ico",
-        "fileHash": "sha256-1989fcbdf4e4dcf1538fc728c83c3d91b5d574dd11394f0f5ccdd64045de0522",
+        "fileHash": "sha256-ea2b77cb95d4de1c1f7f324209463dedc6633b38856b1c19296367254b8134fc",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 43669,
+        "fileSize": 41627,
         "status": 1,
         "language": "vi",
         "authors": [
@@ -15,7 +15,7 @@
             "TvSeries",
             "AsianDrama"
         ],
-        "version": 10,
+        "version": 5,
         "internalName": "VsmovPlugin",
         "description": "Plugin xem phim t\u1eeb VSMOV (vsmov.com)",
         "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/VsmovPlugin.cs3",
