@@ -1,15 +1,17 @@
 [
     {
-        "fileHash": "sha256-fbf76d89900fe63a69c8080c0ac8c79b8f9432f0f84b11ab2b1e1195d73665c1",
+        "fileHash": "sha256-09cda71b1274f8ad84f8d03c72aba9813691d7854b31361595043c5f92a1eb56",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/local/SEXTB-CloudStream4",
-        "fileSize": 26273,
-        "status": 3,
+        "fileSize": 25632,
+        "status": 1,
+        "language": "en",
         "authors": [
             
         ],
-        "version": -1,
+        "version": 1,
         "internalName": "Sextb",
+        "description": "SEXTB catalog and playback plugin",
         "url": "https://raw.githubusercontent.com/local/SEXTB-CloudStream4/builds/Sextb.cs3",
         "name": "Sextb"
     }
