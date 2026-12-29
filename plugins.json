@@ -1,9 +1,9 @@
 [
     {
-        "fileHash": "sha256-2e7bab312dbf05635b17a17850bf899f0e03dd689fcc6d13f7698b78dfc42d9f",
+        "fileHash": "sha256-741b35e4a2f9ccfc439a5f0cfc41154e78212870eeefeae87ef57332962e7950",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/local/SEXTB-CloudStream4",
-        "fileSize": 26690,
+        "fileSize": 25619,
         "status": 1,
         "language": "en",
         "authors": [
