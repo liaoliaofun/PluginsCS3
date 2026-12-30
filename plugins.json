@@ -1,18 +1,24 @@
 [
     {
-        "fileHash": "sha256-ceabbafab1abd0e90c05569369cb0460e9e96504ff3d615ae20a710881fe442b",
+        "fileHash": "sha256-09d0222cd92a3b9dfc8a0a97ab87c049c1a9e3bbe91d5de3bb2dbc46ade78b8a",
         "apiVersion": 1,
-        "repositoryUrl": "https://github.com/local/SEXTB-CloudStream4",
-        "fileSize": 54025,
+        "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
+        "fileSize": 22485,
         "status": 1,
-        "language": "en",
+        "language": "vi",
         "authors": [
             
         ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AsianDrama"
+        ],
         "version": 1,
-        "internalName": "Sextb",
-        "description": "SEXTB catalog and playback plugin",
-        "url": "https://raw.githubusercontent.com/local/SEXTB-CloudStream4/builds/Sextb.cs3",
-        "name": "Sextb"
+        "internalName": "KKPhim",
+        "description": "Plugin xem phim t\u1eeb KKPhim (h\u1ed7 tr\u1ee3 catalog Phim m\u1edbi c\u1eadp nh\u1eadt v1 + fallback)",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/KKPhim.cs3",
+        "name": "KKPhim"
     }
 ]
