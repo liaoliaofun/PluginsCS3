@@ -1,9 +1,9 @@
 [
     {
-        "fileHash": "sha256-09d0222cd92a3b9dfc8a0a97ab87c049c1a9e3bbe91d5de3bb2dbc46ade78b8a",
+        "fileHash": "sha256-4ad6102311f74b1ea813b2010c0229b651f4f4485f2569ee82120902701c97d5",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 22485,
+        "fileSize": 23210,
         "status": 1,
         "language": "vi",
         "authors": [
@@ -17,7 +17,7 @@
         ],
         "version": 1,
         "internalName": "KKPhim",
-        "description": "Plugin xem phim t\u1eeb KKPhim (h\u1ed7 tr\u1ee3 catalog Phim m\u1edbi c\u1eadp nh\u1eadt v1 + fallback)",
+        "description": "Plugin xem phim t\u1eeb KKPhim",
         "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/KKPhim.cs3",
         "name": "KKPhim"
     }
