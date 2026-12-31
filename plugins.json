@@ -1,15 +1,15 @@
 [
     {
-        "fileHash": "sha256-cfeff29a83d9a17a869f0d3c1eec0a91c5a3e42b2ace8b1c1ab3d2211c745e24",
+        "fileHash": "sha256-81a448c5e18a64573c0b71f1528eb0d751473bb6ce7297887325762037137047",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 23461,
+        "fileSize": 23464,
         "status": 2,
         "authors": [
             "Viet69Provider"
         ],
         "tvTypes": [
-            "Movie"
+            "NSFW"
         ],
         "version": 1,
         "internalName": "Viet69Provider",
