@@ -1,24 +1,24 @@
 [
     {
-        "iconUrl": "https://vsmov.com/favicon.ico",
-        "fileHash": "sha256-238eaa3e5395d36b32e8293393eeefbb566aeabb2adf8fdd635db6209ee54a0f",
+        "fileHash": "sha256-4091c563bd9cc9ce0bdf45a76f991eaf6b11f2c69eed2d2eb12cc93c2b6bf3d9",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 75611,
+        "fileSize": 23261,
         "status": 1,
         "language": "vi",
         "authors": [
-            "VSMOV Plugin"
+            
         ],
         "tvTypes": [
             "Movie",
             "TvSeries",
+            "Anime",
             "AsianDrama"
         ],
-        "version": 10,
-        "internalName": "VsmovPlugin",
-        "description": "Plugin xem phim t\u1eeb VSMOV (vsmov.com)",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/VsmovPlugin.cs3",
-        "name": "VsmovPlugin"
+        "version": 1,
+        "internalName": "KKPhim",
+        "description": "Plugin xem phim t\u1eeb KKPhim",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/KKPhim.cs3",
+        "name": "KKPhim"
     }
 ]
