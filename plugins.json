@@ -1,9 +1,9 @@
 [
     {
-        "fileHash": "sha256-4f1756cce93de6825ec32cbd360a48cfd3132b49a335a03a74121cfdb81d984a",
+        "fileHash": "sha256-cfeff29a83d9a17a869f0d3c1eec0a91c5a3e42b2ace8b1c1ab3d2211c745e24",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 20662,
+        "fileSize": 23461,
         "status": 2,
         "authors": [
             "Viet69Provider"
