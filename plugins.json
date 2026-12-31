@@ -1,24 +1,20 @@
 [
     {
-        "fileHash": "sha256-54edc05300fac18eb49a9de1bbfcd118d43d45488c38483ee87a62ab6b3eb7e2",
+        "fileHash": "sha256-e9f4dd747d79e841b92115e173052d017d146e7f8d1324904c5208c4d4df63e0",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/liaoliaofun/PluginsCS3",
-        "fileSize": 28962,
-        "status": 1,
-        "language": "vi",
+        "fileSize": 17116,
+        "status": 2,
         "authors": [
-            
+            "Viet69Provider"
         ],
         "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "AsianDrama"
+            "Movie"
         ],
         "version": 1,
-        "internalName": "KKPhim",
-        "description": "Plugin xem phim t\u1eeb KKPhim",
-        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/KKPhim.cs3",
-        "name": "KKPhim"
+        "internalName": "Viet69Provider",
+        "description": "Viet69 catalog and video provider",
+        "url": "https://raw.githubusercontent.com/liaoliaofun/PluginsCS3/builds/Viet69Provider.cs3",
+        "name": "Viet69Provider"
     }
 ]
